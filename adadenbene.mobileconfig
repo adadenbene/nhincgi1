@@ -99,7 +99,7 @@
 				</array>
 			</dict>
 			<key>PayloadDisplayName</key>
-			<string>Locket Gold 6in1 DNS</string>
+			<string>locket nni DNS</string>
 			<key>PayloadIdentifier</key>
 			<string>com.locketgold.dns</string>
 			<key>PayloadType</key>
@@ -111,14 +111,13 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>- kco gì đâu
-- Picsart Ultra</string>
+	<string>- chan doi</string>
 	<key>PayloadDisplayName</key>
-	<string>nhìn cgi</string>
+	<string>kco</string>
 	<key>PayloadIdentifier</key>
 	<string>com.locketgold.config</string>
 	<key>PayloadOrganization</key>
-	<string>dcm đã bảo đừng nhìn</string>
+	<string>k co gi</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
